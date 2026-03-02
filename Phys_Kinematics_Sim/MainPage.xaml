@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Phys_Kinematics_Sim.MainPage">
+
+    <Grid
+        RowDefinitions="*, *"
+        ColumnDefinitions="*, *, *, *"
+        >
+
+        <Image
+            Source="background.png"
+            Aspect="Fill"
+            Grid.Row="0"
+            Grid.Column="1"
+            Grid.ColumnSpan="2"
+            />
+
+        <AbsoluteLayout
+            x:Name="_imgBackground"
+            Grid.Row= "0"
+            Grid.Column="1"
+            Grid.ColumnSpan="2">
+
+            <Image
+                x:Name="_imgBall"
+                Source="ball.png"
+                AbsoluteLayout.LayoutBounds="0.809, 0.639, 0.1, 0.2"
+                AbsoluteLayout.LayoutFlags="All"
+                />
+
+            <Image
+                x:Name="_imgSpringLaunched"
+                Source="springlaunched.png"
+                AbsoluteLayout.LayoutBounds="1, 0.639, 0.2, 0.2"
+                AbsoluteLayout.LayoutFlags="All"
+                IsVisible="False"
+                />
+
+            <Image
+                x:Name="_imgSpringCoiled"
+                Source="springloaded.png"
+                AbsoluteLayout.LayoutBounds="1.019, 0.639, 0.2, 0.2"
+                AbsoluteLayout.LayoutFlags="All"
+                />
+
+            <Label
+                TextColor="Black"
+                FontSize="20"
+                AbsoluteLayout.LayoutBounds="0.4, 0.93, AutoSize, AutoSize"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                Text="0.5m"
+                ZIndex="2"
+                />
+
+        </AbsoluteLayout>
+    
+    </Grid>
+
+</ContentPage>
