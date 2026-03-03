@@ -9,6 +9,7 @@
         >
 
         <Image
+            x:Name="_imgBackground"
             Source="background.png"
             Aspect="Fill"
             Grid.Row="0"
@@ -17,10 +18,11 @@
             />
 
         <AbsoluteLayout
-            x:Name="_imgBackground"
             Grid.Row= "0"
             Grid.Column="1"
-            Grid.ColumnSpan="2">
+            Grid.ColumnSpan="2"
+            
+            >
 
             <Image
                 x:Name="_imgBall"
@@ -40,6 +42,8 @@
             <Image
                 x:Name="_imgSpringCoiled"
                 Source="springloaded.png"
+                AnchorX="1.019"
+                AnchorY="0.639"
                 AbsoluteLayout.LayoutBounds="1.019, 0.639, 0.2, 0.2"
                 AbsoluteLayout.LayoutFlags="All"
                 />
@@ -54,7 +58,49 @@
                 />
 
         </AbsoluteLayout>
-    
+        <VerticalStackLayout
+            Grid.Column="1"
+            Grid.Row="1"
+            >
+            <Border>
+                <HorizontalStackLayout
+                    HorizontalOptions="Center"
+                    >
+                    <Label
+                        Text="Mass (kg)"
+                        Margin="10, 10, 30, 10"
+                        FontSize="20"
+                        />
+                    <Entry
+                        x:Name="_txtMass"
+                        HorizontalOptions="End"
+                        WidthRequest="70"
+                        HeightRequest="20"
+                        Margin="10, 5, 30, 5"
+                        Unfocused="OnChangeMass"
+                        />
+                </HorizontalStackLayout>
+            </Border>
+
+            <Border>
+                <HorizontalStackLayout
+                    HorizontalOptions="Center"
+                    >
+                    <Label
+                        Text="Force (N)"
+                        Margin="10, 10, 30, 10"
+                        FontSize="20"
+                        />
+                    <Entry
+                        x:Name="_txtForce"
+                        HorizontalOptions="End"
+                        WidthRequest="70"
+                        HeightRequest="20"
+                        Margin="10, 5, 30, 5"
+                        />  
+                </HorizontalStackLayout>
+            </Border>
+        </VerticalStackLayout>
     </Grid>
 
 </ContentPage>
